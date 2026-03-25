@@ -1,0 +1,19 @@
+# Environment variables
+.env
+.env.local
+.env.*
+
+# Node
+node_modules/
+dist/
+.eslintcache
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Artifacts & Local
+.tmp/
+.gemini/

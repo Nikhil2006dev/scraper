@@ -1,0 +1,508 @@
+{
+  "metadata": {
+    "last_updated": "2026-03-25T15:54:54.584Z",
+    "sources_scraped": [
+      "TechCrunch AI",
+      "The Verge AI",
+      "Hacker News (AI)",
+      "MIT Tech Review"
+    ]
+  },
+  "articles": [
+    {
+      "id": "https://news.ycombinator.com/item?id=47518952",
+      "title": "Show HN: Kern – open-source AI Agent with built in Agent-to-Agent communication",
+      "url": "https://github.com/oguzbilgic/kern-ai",
+      "summary": "Article URL: https://github.com/oguzbilgic/kern-ai Comments URL: https://news.ycombinator.com/item?id=47518952 Points: 1 # Comments: 0",
+      "source": "Hacker News (AI)",
+      "published_at": "2026-03-25T15:45:58.000Z",
+      "image_url": ""
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=47518906",
+      "title": "When AI Agents Get AWS Access",
+      "url": "https://encore.dev/blog/ai-agents-aws-credentials",
+      "summary": "Article URL: https://encore.dev/blog/ai-agents-aws-credentials Comments URL: https://news.ycombinator.com/item?id=47518906 Points: 1 # Comments: 0",
+      "source": "Hacker News (AI)",
+      "published_at": "2026-03-25T15:43:21.000Z",
+      "image_url": ""
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=47518817",
+      "title": "What we wish we knew about building AI agents",
+      "url": "https://newsletter.posthog.com/p/what-we-wish-we-knew-before-building",
+      "summary": "Article URL: https://newsletter.posthog.com/p/what-we-wish-we-knew-before-building Comments URL: https://news.ycombinator.com/item?id=47518817 Points: 1 # Comments: 0",
+      "source": "Hacker News (AI)",
+      "published_at": "2026-03-25T15:35:56.000Z",
+      "image_url": ""
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=47518773",
+      "title": "AI coding agents are running on your machines – Do you know what they're doing?",
+      "url": "https://www.sysdig.com/blog/ai-coding-agents-are-running-on-your-machines-do-you-know-what-theyre-doing",
+      "summary": "Article URL: https://www.sysdig.com/blog/ai-coding-agents-are-running-on-your-machines-do-you-know-what-theyre-doing Comments URL: https://news.ycombinator.com/item?id=47518773 Points: 1 # Comments: 0",
+      "source": "Hacker News (AI)",
+      "published_at": "2026-03-25T15:33:20.000Z",
+      "image_url": ""
+    },
+    {
+      "id": "https://www.theverge.com/?p=900389",
+      "title": "Live-service games are such a mess even Fortnite is struggling",
+      "url": "https://www.theverge.com/games/900389/live-service-games-mess-fortnite-layoffs",
+      "summary": "For years, major game publishers and developers have been chasing a particular north star: Fortnite. With its internet-shaking live events and copious celebrity cameos, Epic's battle royale shooter became the epitome of what a live-service game co...",
+      "source": "The Verge AI",
+      "published_at": "2026-03-25T15:22:22.000Z",
+      "image_url": ""
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=47518532",
+      "title": "Before Leon AI 2.0, I want to say this",
+      "url": "https://blog.getleon.ai/before-leon-ai-2-0-i-want-to-say-this/",
+      "summary": "Article URL: https://blog.getleon.ai/before-leon-ai-2-0-i-want-to-say-this/ Comments URL: https://news.ycombinator.com/item?id=47518532 Points: 1 # Comments: 2",
+      "source": "Hacker News (AI)",
+      "published_at": "2026-03-25T15:18:08.000Z",
+      "image_url": ""
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=47518452",
+      "title": "Building an AI Data Analyst Sucks",
+      "url": "https://getbruin.com/blog/build-your-own-ai-data-analyst/",
+      "summary": "Article URL: https://getbruin.com/blog/build-your-own-ai-data-analyst/ Comments URL: https://news.ycombinator.com/item?id=47518452 Points: 1 # Comments: 1",
+      "source": "Hacker News (AI)",
+      "published_at": "2026-03-25T15:13:24.000Z",
+      "image_url": ""
+    },
+    {
+      "id": "https://www.theverge.com/?p=900341",
+      "title": "Senate Democrats are trying to ‘codify’ Anthropic&#8217;s red lines on autonomous weapons and mass surveillance",
+      "url": "https://www.theverge.com/policy/900341/senator-schiff-anthropic-autonomous-weapons-mass-surveillance",
+      "summary": "Anthropic's fight with the Pentagon is expanding to Congress. Sen. Adam Schiff (D-CA) is working on a new bill to \"codify\" Anthropic's red lines and ensure humans make the ultimate decisions in questions of life and death, and Sen. Elissa Slotkin ...",
+      "source": "The Verge AI",
+      "published_at": "2026-03-25T15:05:46.000Z",
+      "image_url": ""
+    },
+    {
+      "id": "https://www.technologyreview.com/?p=1134657",
+      "title": "Why this battery company is pivoting to AI",
+      "url": "https://www.technologyreview.com/2026/03/25/1134657/battery-company-ai-pivot-ses/",
+      "summary": "Qichao Hu doesn’t mince words about how he sees the state of the battery industry. “Almost every Western battery company has either died or is going to die. It’s kind of the reality,” he says. Hu is the CEO of SES AI, a Massachusetts-based battery...",
+      "source": "MIT Tech Review",
+      "published_at": "2026-03-25T15:02:50.000Z",
+      "image_url": ""
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=47518271",
+      "title": "I built a game where an AI judges whether things deserve each other",
+      "url": "https://yoursoulmateis.wtf",
+      "summary": "Article URL: https://yoursoulmateis.wtf Comments URL: https://news.ycombinator.com/item?id=47518271 Points: 1 # Comments: 1",
+      "source": "Hacker News (AI)",
+      "published_at": "2026-03-25T15:02:20.000Z",
+      "image_url": ""
+    },
+    {
+      "id": "https://www.theverge.com/?p=898980",
+      "title": "You can install these wireless security cameras over half a mile away",
+      "url": "https://www.theverge.com/tech/898980/xthings-ulticam-security-camera-wi-fi-halow-wireless",
+      "summary": "First announced earlier this year at CES 2026, Xthings is planning to release two new long-range wireless security camera kits sometime in the second quarter of this year, with pricing ranging from $489.99 to $989.99 depending on the number and ty...",
+      "source": "The Verge AI",
+      "published_at": "2026-03-25T15:00:00.000Z",
+      "image_url": ""
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=47518180",
+      "title": "New Brunswick unveils new AI chatbot for tourists, but not without errors",
+      "url": "https://www.cbc.ca/news/canada/new-brunswick/new-brunswick-tourism-ai-chatbot-explora-9.7139199",
+      "summary": "Article URL: https://www.cbc.ca/news/canada/new-brunswick/new-brunswick-tourism-ai-chatbot-explora-9.7139199 Comments URL: https://news.ycombinator.com/item?id=47518180 Points: 2 # Comments: 0",
+      "source": "Hacker News (AI)",
+      "published_at": "2026-03-25T14:57:05.000Z",
+      "image_url": ""
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=47518116",
+      "title": "AI agents are now deciding what's safe to run (Claude Auto Mode)",
+      "url": "https://grith.ai/blog/claude-auto-mode-removes-prompts-not-risk",
+      "summary": "Article URL: https://grith.ai/blog/claude-auto-mode-removes-prompts-not-risk Comments URL: https://news.ycombinator.com/item?id=47518116 Points: 3 # Comments: 0",
+      "source": "Hacker News (AI)",
+      "published_at": "2026-03-25T14:52:11.000Z",
+      "image_url": ""
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=47518065",
+      "title": "How AI Kills at Scale",
+      "url": "https://msukhareva.substack.com/p/how-ai-kills-at-scale",
+      "summary": "Article URL: https://msukhareva.substack.com/p/how-ai-kills-at-scale Comments URL: https://news.ycombinator.com/item?id=47518065 Points: 1 # Comments: 0",
+      "source": "Hacker News (AI)",
+      "published_at": "2026-03-25T14:49:16.000Z",
+      "image_url": ""
+    },
+    {
+      "id": "https://techcrunch.com/?p=3105909",
+      "title": "Granola raises $125M, hits $1.5B valuation as it expands from meeting notetaker to enterprise AI app",
+      "url": "https://techcrunch.com/2026/03/25/granola-raises-125m-hits-1-5b-valuation-as-it-expands-from-meeting-notetaker-to-enterprise-ai-app/",
+      "summary": "Granola's valuation jumped from $250 million to $1.5 billion with this round, and it has added more support for AI agents after users previously complained.",
+      "source": "TechCrunch AI",
+      "published_at": "2026-03-25T14:48:40.000Z",
+      "image_url": ""
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=47518052",
+      "title": "Show HN: Architect – AI that stress-tests your startup idea before you build it",
+      "url": "https://app.buzarchitect.ai",
+      "summary": "Article URL: https://app.buzarchitect.ai Comments URL: https://news.ycombinator.com/item?id=47518052 Points: 1 # Comments: 0",
+      "source": "Hacker News (AI)",
+      "published_at": "2026-03-25T14:47:51.000Z",
+      "image_url": ""
+    },
+    {
+      "id": "https://techcrunch.com/?p=3105940",
+      "title": "Meta launches new initiative to support entrepreneurship, drive AI adoption",
+      "url": "https://techcrunch.com/2026/03/25/meta-launches-new-initiative-to-support-entrepreneurship-drive-ai-adoption/",
+      "summary": "Meta CEO Mark Zuckerberg said in a memo to staff that small businesses have always been a big part of the company's business model, and that while tens of millions of entrepreneurs already use its platforms to grow and connect with customers, the ...",
+      "source": "TechCrunch AI",
+      "published_at": "2026-03-25T14:45:20.000Z",
+      "image_url": ""
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=47517994",
+      "title": "To Counter China, America's Military AI Needs an Open-Source Reboot",
+      "url": "https://www.nationalreview.com/2026/03/to-counter-china-americas-military-ai-needs-an-open-source-reboot/",
+      "summary": "Article URL: https://www.nationalreview.com/2026/03/to-counter-china-americas-military-ai-needs-an-open-source-reboot/ Comments URL: https://news.ycombinator.com/item?id=47517994 Points: 1 # Comments: 0",
+      "source": "Hacker News (AI)",
+      "published_at": "2026-03-25T14:43:36.000Z",
+      "image_url": ""
+    },
+    {
+      "id": "https://www.theverge.com/?p=900340",
+      "title": "Mark Zuckerberg and Jensen Huang are part of Trump’s new ‘tech panel’",
+      "url": "https://www.theverge.com/policy/900340/trump-tech-panel-mark-zuckerberg-jensen-huang",
+      "summary": "Meta CEO Mark Zuckerberg, Oracle CEO Larry Ellison, Nvidia CEO Jensen Huang, and Google cofounder Sergey Brin will be the first four members of the President's Council of Advisors on Science and Technology (PCAST), according to the Wall Street Jou...",
+      "source": "The Verge AI",
+      "published_at": "2026-03-25T14:41:21.000Z",
+      "image_url": ""
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=47517918",
+      "title": "Gradient Descent into Confusion: How the AI Field Renamed Everything",
+      "url": "https://dreossi.github.io/blog/gradient-descent-into-confusion/",
+      "summary": "Article URL: https://dreossi.github.io/blog/gradient-descent-into-confusion/ Comments URL: https://news.ycombinator.com/item?id=47517918 Points: 2 # Comments: 0",
+      "source": "Hacker News (AI)",
+      "published_at": "2026-03-25T14:36:52.000Z",
+      "image_url": ""
+    },
+    {
+      "id": "https://www.theverge.com/?post_type=vm_stream&p=897580",
+      "title": "Amazon&#8217;s Big Spring Sale 2026: all of the latest deals",
+      "url": "https://www.theverge.com/gadgets/897580/amazon-big-spring-sale-2026-deals-news",
+      "summary": "If you&#8217;re looking for the best time to get a deal this spring, it might very well be during Amazon&#8217;s Big Spring Sale, which is happening now through 2:59AM ET on April 1st. We’re highlighting the best that the sale has to offer, includ...",
+      "source": "The Verge AI",
+      "published_at": "2026-03-25T14:35:30.000Z",
+      "image_url": ""
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=47517874",
+      "title": "Hush: An on-device AI cry detector and soother built for spare phones",
+      "url": "https://hush-baby.app/",
+      "summary": "Article URL: https://hush-baby.app/ Comments URL: https://news.ycombinator.com/item?id=47517874 Points: 1 # Comments: 0",
+      "source": "Hacker News (AI)",
+      "published_at": "2026-03-25T14:33:01.000Z",
+      "image_url": ""
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=47517776",
+      "title": "What Is an AI Product Engineer?",
+      "url": "https://dwyer.co.za/static/what-is-an-ai-product-engineer.html",
+      "summary": "Article URL: https://dwyer.co.za/static/what-is-an-ai-product-engineer.html Comments URL: https://news.ycombinator.com/item?id=47517776 Points: 1 # Comments: 0",
+      "source": "Hacker News (AI)",
+      "published_at": "2026-03-25T14:25:45.000Z",
+      "image_url": ""
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=47517728",
+      "title": "Agentic AI Tools Mapped Across 11 Categories",
+      "url": "https://www.stackone.com/blog/ai-agent-tools-landscape-2026/",
+      "summary": "Article URL: https://www.stackone.com/blog/ai-agent-tools-landscape-2026/ Comments URL: https://news.ycombinator.com/item?id=47517728 Points: 1 # Comments: 0",
+      "source": "Hacker News (AI)",
+      "published_at": "2026-03-25T14:22:09.000Z",
+      "image_url": ""
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=47517683",
+      "title": "Show HN: Vectree – Learn complex concepts through AI-generated interactive SVGs",
+      "url": "https://vectree.io",
+      "summary": "Hi HN, I launched Vectree about 3 weeks ago as an after work side project. It's basically a \"visual Wikipedia\" where you explore concepts through interactive, zoomable SVGs. Link: https://vectree.io Why I built it: Whenever I encountered a new com...",
+      "source": "Hacker News (AI)",
+      "published_at": "2026-03-25T14:19:17.000Z",
+      "image_url": ""
+    },
+    {
+      "id": "https://techcrunch.com/?p=3105918",
+      "title": "Meta turns to AI to make shopping easier on Instagram and Facebook",
+      "url": "https://techcrunch.com/2026/03/25/meta-turns-to-ai-to-make-shopping-easier-on-instagram-and-facebook/",
+      "summary": "Meta is using generative AI to provide more product and brand information to consumers when they're shopping in its apps.",
+      "source": "TechCrunch AI",
+      "published_at": "2026-03-25T14:16:17.000Z",
+      "image_url": ""
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=47517641",
+      "title": "Approva. Human approval infrastructure for AI actions. Open Core",
+      "url": "https://github.com/lookmanrays/approva",
+      "summary": "Article URL: https://github.com/lookmanrays/approva Comments URL: https://news.ycombinator.com/item?id=47517641 Points: 1 # Comments: 0",
+      "source": "Hacker News (AI)",
+      "published_at": "2026-03-25T14:15:10.000Z",
+      "image_url": ""
+    },
+    {
+      "id": "https://www.theverge.com/?p=900270",
+      "title": "Ring finally brings 4K video to its battery-powered doorbell camera",
+      "url": "https://www.theverge.com/tech/900270/ring-4k-battery-powered-video-doorbell-ai-price-release-date-specs",
+      "summary": "Ring has announced its first battery-powered 2K and 4K doorbell cameras. The Ring Battery Video Doorbell Pro 2nd Gen ($249.99) offers 4K video resolution and 10x digital zoom, while the Battery Video Doorbell Plus 2nd Gen ($179.99) offers 2K video...",
+      "source": "The Verge AI",
+      "published_at": "2026-03-25T14:11:55.000Z",
+      "image_url": ""
+    },
+    {
+      "id": "https://www.theverge.com/?p=899433",
+      "title": "Keychron’s mechanical keyboards are up to 60 percent off",
+      "url": "https://www.theverge.com/gadgets/899433/keychron-mechanical-keyboards-amazon-big-spring-sale-2026-deal",
+      "summary": "Keychron makes some of the best mechanical keyboards available, whether you’re something of an enthusiast who intends to hotswap switches or someone who doesn’t want to pay a lot to get a well-built clickity, clackity board. Thankfully, Keychron, ...",
+      "source": "The Verge AI",
+      "published_at": "2026-03-25T14:07:01.000Z",
+      "image_url": ""
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=47517514",
+      "title": "Ark – AI agents waste ~30% of context on tool schemas.I built runtime that learn",
+      "url": "https://github.com/atripati/ark",
+      "summary": "Article URL: https://github.com/atripati/ark Comments URL: https://news.ycombinator.com/item?id=47517514 Points: 1 # Comments: 4",
+      "source": "Hacker News (AI)",
+      "published_at": "2026-03-25T14:04:44.000Z",
+      "image_url": ""
+    },
+    {
+      "id": "https://www.technologyreview.com/?p=1134642",
+      "title": "This startup wants to change how mathematicians do math",
+      "url": "https://www.technologyreview.com/2026/03/25/1134642/this-startup-wants-to-change-how-mathematicians-do-math/",
+      "summary": "Axiom Math, a startup based in Palo Alto, California, has released a free new AI tool for mathematicians, designed to discover mathematical patterns that could unlock solutions to long-standing problems. The tool, called Axplorer, is a redesign of...",
+      "source": "MIT Tech Review",
+      "published_at": "2026-03-25T13:59:17.000Z",
+      "image_url": ""
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=47517431",
+      "title": "We Social Engineered Our Own AI. Here's What Happened",
+      "url": "https://reikon.io/blog/red-team/",
+      "summary": "Article URL: https://reikon.io/blog/red-team/ Comments URL: https://news.ycombinator.com/item?id=47517431 Points: 1 # Comments: 0",
+      "source": "Hacker News (AI)",
+      "published_at": "2026-03-25T13:58:30.000Z",
+      "image_url": ""
+    },
+    {
+      "id": "https://www.theverge.com/?p=900284",
+      "title": "Apple’s iOS 26.4 update adds age verification in the UK",
+      "url": "https://www.theverge.com/tech/900284/apple-ios-26-4-uk-age-verification",
+      "summary": "Apple now requires users in the UK to verify their age with the launch of iOS 26.4. In a support page on Apple's website, the company says users must confirm that they're over 18 to \"use certain services or features, or take certain actions on the...",
+      "source": "The Verge AI",
+      "published_at": "2026-03-25T13:54:10.000Z",
+      "image_url": ""
+    },
+    {
+      "id": "https://www.theverge.com/?p=899580",
+      "title": "The best deals we’ve found from Amazon’s Big Spring Sale (so far)",
+      "url": "https://www.theverge.com/gadgets/899580/best-amazon-big-spring-sale-2026-deals",
+      "summary": "Amazon loves to manufacture an event. March is historically a dry spell for deals; however, with Amazon’s third annual Big Spring Sale, which starts today and runs through March 31st, the retail behemoth is hoping to lure in would-be shoppers with...",
+      "source": "The Verge AI",
+      "published_at": "2026-03-25T13:04:28.000Z",
+      "image_url": ""
+    },
+    {
+      "id": "https://techcrunch.com/?p=3105775",
+      "title": "With Sift, two ex-SpaceX engineers are bringing the software that helped launch rockets to the factory floor",
+      "url": "https://techcrunch.com/2026/03/25/with-sift-stack-two-ex-spacex-engineers-are-bringing-the-software-that-helped-launch-rockets-to-the-factory-floor/",
+      "summary": "Sift is building the data infrastructure for advanced manufacturing.",
+      "source": "TechCrunch AI",
+      "published_at": "2026-03-25T13:00:00.000Z",
+      "image_url": ""
+    },
+    {
+      "id": "https://www.theverge.com/?p=900090",
+      "title": "Dell made its new Pro laptops thinner and tweaked their naming scheme, again",
+      "url": "https://www.theverge.com/tech/900090/dell-made-its-new-pro-laptops-thinner-and-tweaked-their-naming-scheme-again",
+      "summary": "Dell is announcing a new lineup of Pro laptops to go with its recent Precision line relaunch. The new models have rejiggered names: Dell Pro 3, Dell Pro 5, and Dell Pro 7. The Pro 3 and Pro 5 models come in 14- and 16-inch models, while the Pro 7 ...",
+      "source": "The Verge AI",
+      "published_at": "2026-03-25T13:00:00.000Z",
+      "image_url": ""
+    },
+    {
+      "id": "https://www.technologyreview.com/?p=1134636",
+      "title": "The Download: reawakening frozen brains, and the AI Hype Index returns",
+      "url": "https://www.technologyreview.com/2026/03/25/1134636/the-download-reawakening-frozen-brains-and-the-ai-hype-index-returns/",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. This scientist rewarmed and studied pieces of his friend’s cryopreserved brain&#160; L. Stephen&#...",
+      "source": "MIT Tech Review",
+      "published_at": "2026-03-25T12:47:44.000Z",
+      "image_url": ""
+    },
+    {
+      "id": "https://www.technologyreview.com/?p=1134516",
+      "title": "Agentic commerce runs on truth and context",
+      "url": "https://www.technologyreview.com/2026/03/25/1134516/agentic-commerce-runs-on-truth-and-context/",
+      "summary": "Imagine telling a digital agent, “Use my points and book a family trip to Italy. Keep it within budget, pick hotels we’ve liked before, and handle the details.” Instead of returning a list of links, the agent assembles an itinerary and executes th...",
+      "source": "MIT Tech Review",
+      "published_at": "2026-03-25T11:48:13.000Z",
+      "image_url": ""
+    },
+    {
+      "id": "https://techcrunch.com/?p=3105379",
+      "title": "Lucid Bots raises $20M to keep up with demand for its window-washing drones ",
+      "url": "https://techcrunch.com/2026/03/25/lucid-bots-raises-20m-to-keep-up-with-demand-for-its-window-washing-drones/",
+      "summary": "Lucid Bots has seen demand accelerate over the last year for its window cleaning drones and power washing robots.",
+      "source": "TechCrunch AI",
+      "published_at": "2026-03-25T11:00:00.000Z",
+      "image_url": ""
+    },
+    {
+      "id": "https://www.technologyreview.com/?p=1134571",
+      "title": "The AI Hype Index: AI goes to war",
+      "url": "https://www.technologyreview.com/2026/03/25/1134571/the-ai-hype-index-ai-goes-to-war/",
+      "summary": "AI is at war. Anthropic and the Pentagon feuded over how to weaponize Anthropic’s AI model Claude; then OpenAI swept the Pentagon off its feet with an “opportunistic and sloppy” deal. Users quit ChatGPT in droves. People marched through London in ...",
+      "source": "MIT Tech Review",
+      "published_at": "2026-03-25T09:00:00.000Z",
+      "image_url": ""
+    },
+    {
+      "id": "https://techcrunch.com/?p=3105854",
+      "title": "With $3.5B in fresh capital, Kleiner Perkins is going all in on AI",
+      "url": "https://techcrunch.com/2026/03/24/with-3-5b-in-fresh-capital-kleiner-perkins-is-going-all-in-on-ai/",
+      "summary": "The fundraise includes $1 billion for investing in early-stage startups, and $2.5 billion for late-stage growth businesses.",
+      "source": "TechCrunch AI",
+      "published_at": "2026-03-25T00:47:20.000Z",
+      "image_url": ""
+    },
+    {
+      "id": "https://techcrunch.com/?p=3105737",
+      "title": "OpenAI’s Sora was the creepiest app on your phone — now it’s shutting down",
+      "url": "https://techcrunch.com/2026/03/24/openais-sora-was-the-creepiest-app-on-your-phone-now-its-shutting-down/",
+      "summary": "Though the underlying Sora 2 video- and audio-generation model is scarily impressive, there was not sustained interest in an AI-only social feed.",
+      "source": "TechCrunch AI",
+      "published_at": "2026-03-24T23:57:55.000Z",
+      "image_url": ""
+    },
+    {
+      "id": "https://techcrunch.com/?p=3105755",
+      "title": "Kentucky woman rejects $26M offer to turn her farm into a data center",
+      "url": "https://techcrunch.com/2026/03/24/kentucky-woman-rejects-26-million-offer-to-turn-her-farm-into-a-data-center/",
+      "summary": "A \"major artificial intelligence company\" reportedly offered a Kentucky family $26 million to build a data center on their farm.",
+      "source": "TechCrunch AI",
+      "published_at": "2026-03-24T22:22:57.000Z",
+      "image_url": ""
+    },
+    {
+      "id": "https://techcrunch.com/?p=3105640",
+      "title": "Anthropic hands Claude Code more control, but keeps it on a leash",
+      "url": "https://techcrunch.com/2026/03/24/anthropic-hands-claude-code-more-control-but-keeps-it-on-a-leash/",
+      "summary": "Anthropic’s new auto mode for Claude Code lets AI execute tasks with fewer approvals, reflecting a broader shift toward more autonomous tools that balance speed with safety through built-in safeguards.",
+      "source": "TechCrunch AI",
+      "published_at": "2026-03-24T21:00:30.000Z",
+      "image_url": ""
+    },
+    {
+      "id": "https://techcrunch.com/?p=3105675",
+      "title": "Spotify tests new tool to stop AI slop from being attributed to real artists",
+      "url": "https://techcrunch.com/2026/03/24/spotify-tests-new-tool-to-stop-ai-slop-from-being-attributed-to-real-artists/",
+      "summary": "The idea behind the new tool is to give artists more control over which tracks are associated with their name on Spotify.",
+      "source": "TechCrunch AI",
+      "published_at": "2026-03-24T20:56:25.000Z",
+      "image_url": ""
+    },
+    {
+      "id": "https://techcrunch.com/?p=3105584",
+      "title": "Databricks bought two startups to underpin its new AI security product",
+      "url": "https://techcrunch.com/2026/03/24/databricks-buys-two-startups-lakewatch-antimatter-siftd-ai-security/",
+      "summary": "With an overflowing war chest from its recent $5 billion raise, Databricks is buying startups and looking for more. It acquired Antimatter and SiftD.ai.",
+      "source": "TechCrunch AI",
+      "published_at": "2026-03-24T20:40:56.000Z",
+      "image_url": ""
+    },
+    {
+      "id": "https://techcrunch.com/?p=3105603",
+      "title": "Arm is releasing the first in-house chip in its 35-year history",
+      "url": "https://techcrunch.com/2026/03/24/arm-is-releasing-its-first-in-house-chip-in-its-35-year-history/",
+      "summary": "Arm is producing its own CPU for the first time. It developed the CPU with Meta, which is also the chip's first customer.",
+      "source": "TechCrunch AI",
+      "published_at": "2026-03-24T19:48:54.000Z",
+      "image_url": ""
+    },
+    {
+      "id": "https://techcrunch.com/?p=3105345",
+      "title": "OpenAI’s plans to make ChatGPT more like Amazon aren’t going so well",
+      "url": "https://techcrunch.com/2026/03/24/openais-plans-to-make-chatgpt-more-like-amazon-arent-going-so-well/",
+      "summary": "OpenAI says it's moving away from Instant Checkout, which allowed users to buy items directly through the ChatGPT interface.",
+      "source": "TechCrunch AI",
+      "published_at": "2026-03-24T19:27:56.000Z",
+      "image_url": ""
+    },
+    {
+      "id": "https://techcrunch.com/?p=3105572",
+      "title": "Google TV’s new Gemini features keep fans updated on sports teams and more",
+      "url": "https://techcrunch.com/2026/03/24/google-tv-new-gemini-features-keep-fans-updated-on-sports-teams-deep-dives-visual-answers/",
+      "summary": "Three Gemini-powered features are coming to your Google TV. This includes visual responses, deep dives, and sports briefs.",
+      "source": "TechCrunch AI",
+      "published_at": "2026-03-24T19:12:11.000Z",
+      "image_url": ""
+    },
+    {
+      "id": "https://techcrunch.com/?p=3105471",
+      "title": "OpenAI adds open source tools to help developers build for teen safety",
+      "url": "https://techcrunch.com/2026/03/24/openai-adds-open-source-tools-to-help-developers-build-for-teen-safety/",
+      "summary": "Rather than working from scratch to figure out how to make AI safer for teens, developers can use these policies to fortify what they build.",
+      "source": "TechCrunch AI",
+      "published_at": "2026-03-24T18:41:34.000Z",
+      "image_url": ""
+    },
+    {
+      "id": "https://techcrunch.com/?p=3105411",
+      "title": "Talat’s AI meeting notes stay on your machine, not in the cloud",
+      "url": "https://techcrunch.com/2026/03/24/talats-ai-meeting-notes-stay-on-your-machine-not-in-the-cloud/",
+      "summary": "The subscription-free AI meeting notes app is a local-first twist on notetaking tools like Granola.",
+      "source": "TechCrunch AI",
+      "published_at": "2026-03-24T18:41:33.000Z",
+      "image_url": ""
+    },
+    {
+      "id": "https://www.technologyreview.com/?p=1134531",
+      "title": "Exclusive eBook: Are we ready to hand AI agents the keys?",
+      "url": "https://www.technologyreview.com/2026/03/24/1134531/exclusive-ebook-are-we-ready-to-hand-ai-agents-the-keys/",
+      "summary": "We’re starting to give AI agents real autonomy, but are we prepared for what could happen next? This subscriber-only eBook explores this and angles from experts, such as “If we continue on the current path … we are basically playing Russian roulet...",
+      "source": "MIT Tech Review",
+      "published_at": "2026-03-24T18:17:13.000Z",
+      "image_url": ""
+    },
+    {
+      "id": "https://techcrunch.com/?p=3105367",
+      "title": "Doss raises $55M for AI inventory management that plugs into ERP",
+      "url": "https://techcrunch.com/2026/03/24/doss-raises-55m-for-ai-inventory-management-that-plugs-into-erp/",
+      "summary": "Doss's AI-powered inventory management system integrates with existing ERP systems. The Series B round was co-led by Madrona and Premji Invest.",
+      "source": "TechCrunch AI",
+      "published_at": "2026-03-24T17:18:29.000Z",
+      "image_url": ""
+    },
+    {
+      "id": "https://www.technologyreview.com/?p=1134562",
+      "title": "This scientist rewarmed and studied pieces of his friend’s cryopreserved brain",
+      "url": "https://www.technologyreview.com/2026/03/24/1134562/cryopreservation-brain-cryonics-organ-transplantation/",
+      "summary": "L. Stephen Coles’s brain sits cushioned in a vat at a storage facility in Arizona. It has been held there at a temperature of around −146 degrees °C for over a decade, largely undisturbed. That is, apart from the time, a little over a year ago, wh...",
+      "source": "MIT Tech Review",
+      "published_at": "2026-03-24T16:43:36.000Z",
+      "image_url": ""
+    },
+    {
+      "id": "https://techcrunch.com/?p=3105050",
+      "title": "Meet the former Apple designer building a new AI interface at Hark",
+      "url": "https://techcrunch.com/2026/03/24/meet-the-former-apple-designer-building-a-new-ai-interface-at-hark/",
+      "summary": "The company said it would design models, hardware, and interfaces in tandem to deliver a \"seamless end-to-end personal intelligence product.\"",
+      "source": "TechCrunch AI",
+      "published_at": "2026-03-24T16:00:00.000Z",
+      "image_url": ""
+    }
+  ]
+}
